@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Colour Blindness/Colour Blindness.vcxproj" Id="f215f596-a167-4f49-b65a-f369d89dceb5" />
+</Solution>
